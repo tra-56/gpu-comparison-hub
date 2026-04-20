@@ -4,14 +4,13 @@
   "installCommand": "pnpm install",
   "framework": "vite",
   "outputDirectory": "dist/public",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
+  ],
   "env": {
     "NODE_ENV": "production"
-  },
-  "regions": ["sin1", "hnd1", "sfo1"],
-  "functions": {
-    "server/index.ts": {
-      "memory": 1024,
-      "maxDuration": 60
-    }
   }
 }
